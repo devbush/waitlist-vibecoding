@@ -1,4 +1,4 @@
-# waitlist-oneshot
+# waitlist-vibecoding
 
 Une expérience : demander à un agent de code de construire une app en un seul prompt, puis lui ajouter des fonctionnalités une par une, sans aucun cadrage. Trois essais indépendants, avec exactement les mêmes prompts.
 
